@@ -38,17 +38,29 @@ The objective was to build an end-to-end data analysis pipeline — from raw CSV
 
 GlobalTemperatureTrend/
 │
+
 ├── data/
+
 │ └── GlobalLandTemperaturesByCountry.csv
+
 │
+
 ├── src/
+
 │ ├── preprocess.py
+
 │ ├── database.py
+
 │ ├── analysis.py
+
 │ ├── visualize.py
+
 │
+
 ├── main.py
+
 ├── requirements.txt
+
 └── README.md
 
 
